@@ -1,0 +1,224 @@
+@import "tailwindcss";
+
+/* Configure dark mode to use class strategy */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Core Palette: Volcanic & Wine - Light Mode (default) */
+  --color-primary: #800020;
+  --color-on-primary: #ffffff;
+
+  --color-secondary: #2c3e50;
+  --color-on-secondary: #ffffff;
+
+  --color-background: #fdfcfb;
+  --color-on-background: #1a1a1a;
+
+  --color-surface: #ffffff;
+  --color-on-surface: #1a1a1a;
+
+  --color-surface-variant: #f4f1ee;
+  --color-on-surface-variant: #4a4a4a;
+
+  --color-outline: #d1cfcd;
+  --color-outline-variant: #e5e3e1;
+
+  --color-error: #b3261e;
+  --color-on-error: #ffffff;
+
+  --radius-default: 0.25rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+
+  --font-headline: "Noto Serif";
+  --font-body: "Manrope";
+  --font-label: "Manrope";
+}
+
+/* Dark mode color overrides */
+.dark {
+  --color-primary: #ff4d6d;
+  --color-on-primary: #ffffff;
+
+  --color-secondary: #90a4ae;
+  --color-on-secondary: #1a1a1a;
+
+  --color-background: #0f1111;
+  --color-on-background: #f0f0f0;
+
+  --color-surface: #1a1c1c;
+  --color-on-surface: #f0f0f0;
+
+  --color-surface-variant: #2d2f2f;
+  --color-on-surface-variant: #c3c7cb;
+
+  --color-outline: #43474b;
+  --color-outline-variant: #333535;
+
+  --color-error: #f2b8b5;
+  --color-on-error: #601410;
+}
+
+@layer base {
+  body {
+    @apply font-body text-on-surface bg-background overflow-x-hidden;
+  }
+
+  h1, h2, h3, .serif {
+    @apply font-headline;
+  }
+
+  /* Custom Scrollbar - Light Mode */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--color-surface-variant);
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-primary);
+    border-radius: 4px;
+    border: 2px solid var(--color-surface-variant);
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-primary);
+    filter: brightness(1.2);
+  }
+
+  /* Firefox */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-primary) var(--color-surface-variant);
+  }
+}
+
+/* Dark Mode Scrollbar */
+.dark ::-webkit-scrollbar-track {
+  background: var(--color-surface-variant);
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: var(--color-primary);
+  border: 2px solid var(--color-surface-variant);
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  filter: brightness(1.3);
+}
+
+@layer components {
+  .texture-overlay {
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+    opacity: 0.02;
+    pointer-events: none;
+  }
+
+  .macos-btn {
+    background: linear-gradient(180deg, #620000 0%, #8c0100 100%);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  }
+
+  /* macOS Style Bezel Button */
+  .macos-button {
+    position: relative;
+    background: linear-gradient(to bottom, #ffffff 0%, #f0f0f0 100%);
+    border: 1px solid #b4b4b4;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.05), inset 0 1px 0 rgba(255,255,255,0.8);
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark .macos-button {
+    background: linear-gradient(to bottom, #43474b 0%, #2f3131 100%);
+    border-color: #5a5e62;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.2), inset 0 1px 0 rgba(255,255,255,0.05);
+  }
+  
+  .macos-button:hover {
+    background: linear-gradient(to bottom, #ffffff 0%, #e8e8e8 100%);
+    border-color: #999999;
+  }
+
+  .dark .macos-button:hover {
+    background: linear-gradient(to bottom, #4d5155 0%, #3a3c3e 100%);
+    border-color: #73777b;
+  }
+  
+  .macos-button:active {
+    background: linear-gradient(to bottom, #e0e0e0 0%, #f0f0f0 100%);
+    box-shadow: inset 0 1px 3px rgba(0,0,0,0.1);
+    transform: translateY(0.5px);
+  }
+  
+  .macos-button-primary {
+    background: linear-gradient(to bottom, #4a5a6a 0%, #36454F 100%);
+    border: 1px solid #2c3e50;
+    color: white;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.1), inset 0 1px 0 rgba(255,255,255,0.2);
+  }
+
+  .dark .macos-button-primary {
+    background: linear-gradient(to bottom, #546e7a 0%, #455a64 100%);
+    border-color: #37474f;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.3), inset 0 1px 0 rgba(255,255,255,0.1);
+  }
+  
+  .macos-button-primary:hover {
+    background: linear-gradient(to bottom, #546e7a 0%, #455a64 100%);
+  }
+
+  .dark .macos-button-primary:hover {
+    background: linear-gradient(to bottom, #607d8b 0%, #546e7a 100%);
+  }
+
+  /* macOS Style Window Card */
+  .macos-window {
+    background: #ffffff;
+    border: 1px solid #d1d1d1;
+    box-shadow: 0 10px 30px -5px rgba(0,0,0,0.1), 0 4px 10px -5px rgba(0,0,0,0.05);
+    overflow: hidden;
+  }
+
+  .dark .macos-window {
+    background: #2f3131;
+    border-color: #43474b;
+    box-shadow: 0 10px 30px -5px rgba(0,0,0,0.4), 0 4px 10px -5px rgba(0,0,0,0.2);
+  }
+  
+  .macos-window-header {
+    background: linear-gradient(to bottom, #f6f6f6 0%, #e8e8e8 100%);
+    border-bottom: 1px solid #d1d1d1;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+    gap: 6px;
+  }
+
+  .dark .macos-window-header {
+    background: linear-gradient(to bottom, #43474b 0%, #2f3131 100%);
+    border-bottom-color: #43474b;
+  }
+  
+  .window-dot { @apply w-2.5 h-2.5 rounded-full; }
+  .dot-red { background: #ff5f57; border: 0.5px solid #e0443e; }
+  .dot-yellow { background: #ffbd2e; border: 0.5px solid #dea123; }
+  .dot-green { background: #27c93f; border: 0.5px solid #1aab29; }
+
+  .mac-bezel {
+    box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.2)
+  }
+  
+  .ambient-lift {
+    box-shadow: 0 8px 32px rgba(26, 28, 28, 0.06)
+  }
+
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    vertical-align: middle;
+  }
+}

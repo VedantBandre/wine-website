@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>My Cart | Lava &amp; Vine - Heritage Digital</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+    vertical-align: middle
+    }
+.grain-overlay {
+    position: relative
+    }
+.grain-overlay::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuAMAa4B5Fu69zGjiWnhh5lxGExJkESWW1wDkHYm3CnOW0ytUds6PD5B6CtoqF8ve9PMgDLM8YpbIU7_Ks3xiD74w364dH7vU2LFSh9Os5gLR2G9L6yW8Ys-05uS9JmJB28hfa1njNGxB7-S-MwUcME6EF_FPo_HWpW0moBDsZ9Y1xxTMPKXF2CE4yYLLmkabQPjRGeHAQe12h6zKoiHnl-hI93uuYNGl0o3xxahfctu0Nj31YuEHgdl0hAmYNGlG0U0mSQ7s-sjs5w);
+    opacity: 0.02;
+    pointer-events: none;
+    z-index: 10
+    }
+.mac-bezel {
+    box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.2)
+    }
+.ambient-lift {
+    box-shadow: 0 8px 32px rgba(26, 28, 28, 0.06)
+    }</style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary-fixed-dim": "#b1cad7",
+                      "primary-container": "#8c0100",
+                      "tertiary-fixed": "#cde6f4",
+                      "on-tertiary-fixed": "#051e28",
+                      "error-container": "#ffdad6",
+                      "surface-container": "#eeeeee",
+                      "surface-tint": "#b52619",
+                      "error": "#ba1a1a",
+                      "tertiary": "#18303a",
+                      "on-error": "#ffffff",
+                      "on-background": "#1a1c1c",
+                      "secondary": "#48626e",
+                      "surface-container-highest": "#e2e2e2",
+                      "on-tertiary-fixed-variant": "#334a55",
+                      "on-tertiary-container": "#9bb3c0",
+                      "on-secondary-fixed-variant": "#304a55",
+                      "outline": "#73777b",
+                      "primary": "#620000",
+                      "on-primary-fixed-variant": "#920703",
+                      "surface-dim": "#dadada",
+                      "on-surface": "#1a1c1c",
+                      "surface-container-low": "#f4f3f3",
+                      "on-surface-variant": "#43474b",
+                      "surface-container-high": "#e8e8e8",
+                      "surface": "#f9f9f9",
+                      "on-tertiary": "#ffffff",
+                      "on-primary": "#ffffff",
+                      "primary-fixed": "#ffdad4",
+                      "inverse-primary": "#ffb4a8",
+                      "background": "#f9f9f9",
+                      "tertiary-container": "#2f4651",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary-fixed": "#cbe7f5",
+                      "outline-variant": "#c3c7cb",
+                      "inverse-on-surface": "#f1f1f1",
+                      "on-error-container": "#93000a",
+                      "secondary-fixed-dim": "#afcbd8",
+                      "on-primary-fixed": "#410000",
+                      "surface-variant": "#e2e2e2",
+                      "surface-bright": "#f9f9f9",
+                      "on-secondary-fixed": "#021f29",
+                      "on-secondary-container": "#4e6874",
+                      "on-secondary": "#ffffff",
+                      "secondary-container": "#cbe7f5",
+                      "primary-fixed-dim": "#ffb4a8",
+                      "on-primary-container": "#ff9281",
+                      "inverse-surface": "#2f3131"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "fontFamily": {
+                      "headline": ["Noto Serif"],
+                      "body": ["Manrope"],
+                      "label": ["Manrope"]
+              }
+            },
+          }
+        }
+      </script>
+</head>
+<body class="bg-surface font-body text-on-surface selection:bg-primary-fixed selection:text-primary grain-overlay">
+<!-- TopNavBar -->
+<header class="top-0 z-50 bg-[#f9f9f9] dark:bg-stone-950 font-['Noto_Serif'] text-stone-900 dark:text-stone-100 flex justify-between items-center w-full px-8 py-4 max-w-full mx-auto">
+<div class="text-2xl font-bold tracking-tight font-['Noto_Serif'] text-[#36454F] dark:text-stone-300">Heritage Digital</div>
+<nav class="hidden md:flex items-center space-x-8 text-sm tracking-wide">
+<a class="text-stone-600 dark:text-stone-400 hover:text-stone-900 transition-colors" href="#">Vineyards</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-stone-900 transition-colors" href="#">Vintages</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-stone-900 transition-colors" href="#">Cellar</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-stone-900 transition-colors" href="#">Experience</a>
+</nav>
+<div class="flex items-center space-x-6">
+<div class="hidden lg:flex items-center bg-surface-container rounded-full px-4 py-1.5 border border-outline-variant/10">
+<span class="material-symbols-outlined text-on-surface-variant text-xl">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm ml-2 w-48 font-label" placeholder="Search our collection..." type="text"/>
+</div>
+<div class="flex items-center space-x-4">
+<button class="relative text-[#620000] dark:text-red-800 transition-opacity active:opacity-80">
+<span class="material-symbols-outlined text-2xl" data-icon="shopping_bag">shopping_bag</span>
+<span class="absolute -top-1 -right-1 bg-primary text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold">2</span>
+</button>
+<button class="text-stone-600 dark:text-stone-400 hover:text-stone-900 transition-colors">
+<span class="material-symbols-outlined text-2xl" data-icon="person">person</span>
+</button>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-8 py-12 lg:py-20">
+<div class="flex flex-col lg:flex-row gap-12">
+<!-- Cart Content Area -->
+<div class="flex-1">
+<div class="mb-12">
+<h1 class="font-headline text-5xl font-bold text-on-surface tracking-tight mb-4">My Cart</h1>
+<p class="font-body text-on-surface-variant max-w-lg">Review your selection from our volcanic Atlantic vineyards. Your curation reflects the heritage of the Canary Islands.</p>
+</div>
+<!-- Cart List -->
+<div class="space-y-12">
+<!-- Item 1 -->
+<div class="flex flex-col md:flex-row gap-8 items-start md:items-center pb-8 border-b border-outline-variant/10">
+<div class="w-32 h-40 bg-surface-container-low rounded-lg overflow-hidden flex items-center justify-center">
+<img alt="Basalt Reserve 2021" class="w-full h-full object-cover" data-alt="Studio photograph of a premium red wine bottle with a minimal label, soft studio lighting on dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrz9SJTRW4SM9KyO2Ey4tZPM4bciaPSB_ZwQ5d51Eu7dGwqQBNKopKbysz8beqyPYUVfwv6uJqWcGdOc6hsV0jecedE-7n_79kDJ5QNCf7V0Z1vAdXXrJUo3Nct3u_G6rnPml9sXa_hmHTUlyESId-GNw0fg1XNaJi8_GUMwCgDSnw05NgLhefMkc4zUZtProZsdvrpmvwHBhpHD-ruaabBzmuFhvVUlbrDZXa2HtMrivkoz0hY2IM1oO_ZdALsfOunCp7kAXvRg0"/>
+</div>
+<div class="flex-1">
+<span class="font-label text-xs uppercase tracking-widest text-primary font-bold">Vintage 2021</span>
+<h3 class="font-headline text-2xl font-semibold text-on-surface mt-1">Basalt Reserve</h3>
+<p class="text-on-surface-variant text-sm mt-2 font-body">750ml • Lanzarote D.O.</p>
+</div>
+<div class="flex items-center gap-6">
+<!-- macOS Style Counter -->
+<div class="flex items-center bg-surface-container-high rounded-lg p-1 ambient-lift border border-outline-variant/15">
+<button class="w-8 h-8 flex items-center justify-center hover:bg-surface-container-lowest rounded-md transition-all">
+<span class="material-symbols-outlined text-sm">remove</span>
+</button>
+<span class="w-10 text-center font-headline font-bold text-lg">1</span>
+<button class="w-8 h-8 flex items-center justify-center hover:bg-surface-container-lowest rounded-md transition-all">
+<span class="material-symbols-outlined text-sm">add</span>
+</button>
+</div>
+<div class="text-right min-w-[80px]">
+<p class="font-headline text-xl font-bold text-on-surface">€84.00</p>
+</div>
+<button class="text-on-surface-variant hover:text-error transition-colors">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex flex-col md:flex-row gap-8 items-start md:items-center pb-8 border-b border-outline-variant/10">
+<div class="w-32 h-40 bg-surface-container-low rounded-lg overflow-hidden flex items-center justify-center">
+<img alt="Atlantic Mist 2022" class="w-full h-full object-cover" data-alt="Elegant white wine bottle chilled with condensation, bright airy background with hints of coastal light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKoD7Qr1wY_1EWSzSD698Y7Z8I3_8W4M_FK-3yoRez4QyEjsMIfXBvPagtX9N0VpXsA1AGMyjxzUyTn89pZl5c8KzYKdcY4DFYG6jKVY2a6-EPMv50cCHuIymYH7bCKz95Hx7pKjCe2uZeZCdTPPWonJxkw-IUFl0lBjTvpNt4ovSQBj7Oms6O2nIGd6qwwCMS3hww9nN347dfonl3ANxm-6CwvKgjCCea8_TR0_W9VbOjJvCx5lJ-N3JSWwiJQ5EhHCo1-ihHDR4"/>
+</div>
+<div class="flex-1">
+<span class="font-label text-xs uppercase tracking-widest text-primary font-bold">Vintage 2022</span>
+<h3 class="font-headline text-2xl font-semibold text-on-surface mt-1">Atlantic Mist</h3>
+<p class="text-on-surface-variant text-sm mt-2 font-body">750ml • Malvasía Volcánica</p>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex items-center bg-surface-container-high rounded-lg p-1 ambient-lift border border-outline-variant/15">
+<button class="w-8 h-8 flex items-center justify-center hover:bg-surface-container-lowest rounded-md transition-all">
+<span class="material-symbols-outlined text-sm">remove</span>
+</button>
+<span class="w-10 text-center font-headline font-bold text-lg">2</span>
+<button class="w-8 h-8 flex items-center justify-center hover:bg-surface-container-lowest rounded-md transition-all">
+<span class="material-symbols-outlined text-sm">add</span>
+</button>
+</div>
+<div class="text-right min-w-[80px]">
+<p class="font-headline text-xl font-bold text-on-surface">€112.00</p>
+<p class="text-xs text-on-surface-variant">€56.00 ea</p>
+</div>
+<button class="text-on-surface-variant hover:text-error transition-colors">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Gift Options Section -->
+<div class="mt-16 p-8 bg-surface-container rounded-xl border border-outline-variant/5">
+<div class="flex items-start gap-6">
+<div class="bg-primary-container/10 p-3 rounded-full">
+<span class="material-symbols-outlined text-primary text-2xl">edit_note</span>
+</div>
+<div class="flex-1">
+<h4 class="font-headline text-xl font-semibold mb-2">The Personal Touch</h4>
+<p class="text-sm text-on-surface-variant mb-6 font-body leading-relaxed">As a family estate, we believe wine is a conversation. Add a handwritten note on Heritage parchment paper for your recipient.</p>
+<textarea class="w-full bg-surface-container-lowest border-outline-variant/20 rounded-lg p-4 text-sm focus:ring-primary focus:border-primary transition-all min-h-[100px] font-body" placeholder="Write your message here (Max 250 characters)..."></textarea>
+</div>
+</div>
+</div>
+</div>
+<!-- Sticky Sidebar -->
+<aside class="w-full lg:w-[400px]">
+<div class="sticky top-24 bg-surface-container-lowest p-8 rounded-2xl ambient-lift border border-outline-variant/10">
+<h2 class="font-headline text-2xl font-bold mb-8">Order Summary</h2>
+<div class="space-y-6">
+<div class="flex justify-between items-center font-body">
+<span class="text-on-surface-variant">Subtotal (3 items)</span>
+<span class="font-headline font-semibold">€196.00</span>
+</div>
+<div class="flex justify-between items-center font-body">
+<span class="text-on-surface-variant">Shipping</span>
+<span class="text-primary font-bold">FREE</span>
+</div>
+<div class="flex justify-between items-center font-body">
+<span class="text-on-surface-variant">Tax estimate</span>
+<span class="font-headline font-semibold">€13.72</span>
+</div>
+<div class="pt-6 mt-6 border-t border-outline-variant/10 flex justify-between items-end">
+<span class="font-headline text-lg font-bold">Total</span>
+<div class="text-right">
+<p class="font-headline text-3xl font-bold text-primary">€209.72</p>
+<p class="text-[10px] text-on-surface-variant uppercase tracking-tighter">VAT included</p>
+</div>
+</div>
+<div class="mt-8 space-y-4">
+<button class="w-full bg-gradient-to-b from-primary to-primary-container text-white py-4 rounded-lg font-bold mac-bezel shadow-lg hover:brightness-110 active:scale-[0.98] transition-all">
+                                Proceed to Checkout
+                            </button>
+<div class="flex items-center justify-center gap-2 text-on-surface-variant text-xs font-label opacity-70">
+<span class="material-symbols-outlined text-sm">lock</span>
+                                Secure Transaction via Atlantic Pay
+                            </div>
+</div>
+<!-- Progress indicator for Free Shipping -->
+<div class="mt-10 p-4 bg-tertiary-fixed rounded-lg">
+<p class="text-xs font-bold text-on-tertiary-fixed mb-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">local_shipping</span>
+                                SHIPPING STATUS
+                            </p>
+<div class="w-full h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[100%]"></div>
+</div>
+<p class="text-[11px] text-on-tertiary-fixed-variant mt-2">You have unlocked <span class="font-bold">Free Global Shipping</span> on this order.</p>
+</div>
+</div>
+</div>
+</aside>
+</div>
+<!-- Complete the Cellar Carousel -->
+<section class="mt-24">
+<div class="flex justify-between items-end mb-10">
+<div>
+<h2 class="font-headline text-3xl font-bold">Complete the Cellar</h2>
+<p class="text-on-surface-variant font-body">Curated pairings to enhance your current selection.</p>
+</div>
+<div class="flex gap-2">
+<button class="p-2 border border-outline-variant/20 rounded-full hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<button class="p-2 border border-outline-variant/20 rounded-full hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Suggestion 1 -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] bg-surface-container-low rounded-xl overflow-hidden mb-4 relative">
+<img alt="Lunar Red" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Premium wine bottle on volcanic rock texture, dramatic shadows, moody lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKWoKtC1H5Oh1RYFM_ywScM_N00ApKF-SxnZd_AdzNfM1jZMxN4g8a_Q8iN7WZj1UujleTHTXOihg00DyjlpSa2Ml56B8eJxpCR8JG3c_sRxVkNnEKX010PWOaGGdhUXP-7zqM_iz2kEVB4AsrqMUo12oL-2hGiIFH48kU0zZgO39DEkLOj82kX_pHq5yZO3mtmHBF3sN1b_QmoM6UYG4EMygmMpJ4JR_sizaxypcVn8_6TbPCJ8IuKwft4q3SxojwWirmXCwZxWo"/>
+<button class="absolute bottom-4 right-4 bg-surface-container-lowest p-3 rounded-full ambient-lift opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-primary">add_shopping_cart</span>
+</button>
+</div>
+<h4 class="font-headline font-semibold text-lg">Lunar Red 2020</h4>
+<p class="text-on-surface-variant text-sm font-label">SYRAH • €92.00</p>
+</div>
+<!-- Suggestion 2 -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] bg-surface-container-low rounded-xl overflow-hidden mb-4 relative">
+<img alt="Sunfire Gold" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Golden hued white wine being poured into a crystal glass, slow motion splash, warm light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAV_e4tCfF_jEp5a3HbK_c0GSnXNncR0BEjriKmYS_GILNusuf9RIBZLhCpx5AEeK7F4Kza1lfEQKHNercpNWCmHcvGSjKsCkt7IDq49lnKBkLmtWtSTr3fD_zM9CPR2qti6lxnKmdjHqTcWQ0-zSEy08AwPMeInTM3VOAOqgvlZZbPxzVM93byJ8Xej5CX8yhezj9i51IR98UCNmKkfgjf9OoQqXJm5rqc1U_Lj53bLka_ljXVIQEprqzp3UQwXVK3YzvbMYbjlLw"/>
+<button class="absolute bottom-4 right-4 bg-surface-container-lowest p-3 rounded-full ambient-lift opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-primary">add_shopping_cart</span>
+</button>
+</div>
+<h4 class="font-headline font-semibold text-lg">Sunfire Gold 2021</h4>
+<p class="text-on-surface-variant text-sm font-label">MOSCATEL • €45.00</p>
+</div>
+<!-- Suggestion 3 -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] bg-surface-container-low rounded-xl overflow-hidden mb-4 relative">
+<img alt="Oak Aged Special" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Ancient oak wine barrels in a dark cellar, dim candlelight, dusty atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuANujCdNI8PsJNdswYd4gqoRPZsbPBccRlz6ukNRbrkiUPs1ek2yBI3nKwGHGpapo_z72ZH7zpIY8qfMyfGNZuEDFFfJ2DZHnxBTk5lI77uz8yALombWJE-6PcXsG0ff8emxtk9tvya0S3BKwFlJYRLEArPY3pV0cR2QY4iyooKN-Wx0BgHhg5e6XJLt6_r87haaTvM4rh2Sl3hitLmuLGNA1orOhyx1ClLQI3s8jWUUKN4p_4PxbYXC7ZEb7PyQeTZs4A001QLM-w"/>
+<button class="absolute bottom-4 right-4 bg-surface-container-lowest p-3 rounded-full ambient-lift opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-primary">add_shopping_cart</span>
+</button>
+</div>
+<h4 class="font-headline font-semibold text-lg">Cinder Oak 2018</h4>
+<p class="text-on-surface-variant text-sm font-label">RESERVA • €128.00</p>
+</div>
+<!-- Suggestion 4 -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] bg-surface-container-low rounded-xl overflow-hidden mb-4 relative">
+<img alt="Coastal Rose" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Rose wine bottle on beach sand at sunset, soft pink and orange reflections" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAthIXAF2GpaDrzHNFw3HwwXnaoAqRur-zFxi7aXlyoyebtrhV8z-XEKie8dIwQI0l0QfJjmRCTWrC8W_c9v_1PMAmVFp6qm35_OCApMr_m78wVJKVQ98cQMBrvTR1ATtPK7ZI4z4Hz3dKjPe3ECA-MmNpbnvovJNn-HwIqEervuNMMEqtjxeX4Dfbyd3JvXhuKhBCBPx4yPUDH9EIAiyZCvqzYr1ep1l3FKvVI6obCMu_yisTLH_svG7BpmBiOL-AynwUR6eVU92s"/>
+<button class="absolute bottom-4 right-4 bg-surface-container-lowest p-3 rounded-full ambient-lift opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-primary">add_shopping_cart</span>
+</button>
+</div>
+<h4 class="font-headline font-semibold text-lg">Coastal Blush 2022</h4>
+<p class="text-on-surface-variant text-sm font-label">ROSE • €38.00</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#eeeeee] dark:bg-stone-900 w-full mt-auto border-t border-stone-300 dark:border-stone-800 font-['Manrope'] text-sm tracking-wide text-[#36454F] dark:text-stone-400">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-8 w-full max-w-7xl mx-auto">
+<div class="text-lg font-bold font-['Noto_Serif'] mb-4 md:mb-0">Heritage Digital</div>
+<div class="flex flex-wrap justify-center gap-6 mb-4 md:mb-0">
+<a class="text-stone-500 hover:text-stone-800 dark:text-stone-400 dark:hover:text-stone-200 underline decoration-stone-300 transition-all duration-300" href="#">Privacy Policy</a>
+<a class="text-stone-500 hover:text-stone-800 dark:text-stone-400 dark:hover:text-stone-200 underline decoration-stone-300 transition-all duration-300" href="#">Shipping Info</a>
+<a class="text-stone-500 hover:text-stone-800 dark:text-stone-400 dark:hover:text-stone-200 underline decoration-stone-300 transition-all duration-300" href="#">Terms of Service</a>
+<a class="text-stone-500 hover:text-stone-800 dark:text-stone-400 dark:hover:text-stone-200 underline decoration-stone-300 transition-all duration-300" href="#">Contact</a>
+</div>
+<p class="text-[10px] uppercase tracking-widest opacity-60">© 2024 Heritage Digital Canary Islands. All rights reserved.</p>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Earthbound Sommelier | Volcanic Heritage</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-highest": "#e1e3e4",
+                        "on-tertiary-container": "#2c3e50",
+                        "on-tertiary-fixed-variant": "#455a64",
+                        "error": "#b00020",
+                        "surface-tint": "#36454F",
+                        "surface-container": "#f1f3f4",
+                        "secondary": "#546e7a",
+                        "tertiary": "#37474f",
+                        "on-error": "#ffffff",
+                        "on-background": "#1a1c1e",
+                        "primary-container": "#cfd8dc",
+                        "error-container": "#f9dadc",
+                        "on-tertiary-fixed": "#102027",
+                        "tertiary-fixed": "#cfd8dc",
+                        "tertiary-fixed-dim": "#b0bec5",
+                        "on-surface-variant": "#44474e",
+                        "surface-container-low": "#f7f9fa",
+                        "surface-container-high": "#e7e9eb",
+                        "on-surface": "#1a1c1e",
+                        "surface-dim": "#d8dade",
+                        "outline": "#74777f",
+                        "on-secondary-fixed-variant": "#37474f",
+                        "on-primary-fixed-variant": "#263238",
+                        "primary": "#36454F",
+                        "surface-variant": "#dee3eb",
+                        "on-primary-fixed": "#000000",
+                        "secondary-fixed-dim": "#b0bec5",
+                        "surface-bright": "#fdfbff",
+                        "on-error-container": "#410002",
+                        "inverse-primary": "#d1e4ff",
+                        "background": "#fdfbff",
+                        "inverse-on-surface": "#f1f0f4",
+                        "outline-variant": "#c4c7cf",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-container": "#eceff1",
+                        "secondary-fixed": "#eceff1",
+                        "on-primary": "#ffffff",
+                        "surface": "#fdfbff",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed": "#d3e4ff",
+                        "on-primary-container": "#001d36",
+                        "inverse-surface": "#2f3033",
+                        "secondary-container": "#cfd8dc",
+                        "primary-fixed-dim": "#adc9fe",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-container": "#111d23",
+                        "on-secondary-fixed": "#000000"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "8px",
+                        "lg": "12px",
+                        "xl": "16px",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        .font-noto-serif { font-family: 'Noto Serif', serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        
+        /* macOS Style Bezel Button */
+        .macos-button {
+            position: relative;
+            background: linear-gradient(to bottom, #ffffff 0%, #f0f0f0 100%);
+            border: 1px solid #b4b4b4;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.05), inset 0 1px 0 rgba(255,255,255,0.8);
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .macos-button:hover {
+            background: linear-gradient(to bottom, #ffffff 0%, #e8e8e8 100%);
+            border-color: #999999;
+        }
+        .macos-button:active {
+            background: linear-gradient(to bottom, #e0e0e0 0%, #f0f0f0 100%);
+            box-shadow: inset 0 1px 3px rgba(0,0,0,0.1);
+            transform: translateY(0.5px);
+        }
+        
+        .macos-button-primary {
+            background: linear-gradient(to bottom, #4a5a6a 0%, #36454F 100%);
+            border: 1px solid #2c3e50;
+            color: white;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.1), inset 0 1px 0 rgba(255,255,255,0.2);
+        }
+        .macos-button-primary:hover {
+            background: linear-gradient(to bottom, #546e7a 0%, #455a64 100%);
+        }
+
+        /* macOS Style Window Card */
+        .macos-window {
+            background: #ffffff;
+            border: 1px solid #d1d1d1;
+            box-shadow: 0 10px 30px -5px rgba(0,0,0,0.1), 0 4px 10px -5px rgba(0,0,0,0.05);
+            overflow: hidden;
+        }
+        .macos-window-header {
+            background: linear-gradient(to bottom, #f6f6f6 0%, #e8e8e8 100%);
+            border-bottom: 1px solid #d1d1d1;
+            height: 24px;
+            display: flex;
+            align-items: center;
+            padding: 0 10px;
+            gap: 6px;
+        }
+        .window-dot { width: 10px; height: 10px; border-radius: 50%; }
+        .dot-red { background: #ff5f57; border: 0.5px solid #e0443e; }
+        .dot-yellow { background: #ffbd2e; border: 0.5px solid #dea123; }
+        .dot-green { background: #27c93f; border: 0.5px solid #1aab29; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- TopNavBar: Premium Desktop Style -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-xl border-b border-gray-200">
+<div class="flex justify-between items-center px-6 py-3 max-w-7xl mx-auto">
+<div class="flex items-center gap-8">
+<div class="text-lg font-bold text-primary font-noto-serif flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">landscape</span>
+                Earthbound Sommelier
+            </div>
+<div class="hidden md:flex gap-6 items-center font-label text-sm font-medium tracking-tight">
+<a class="text-primary border-b-2 border-primary pb-0.5" href="#">Our Story</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Wines</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Visit Us</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Heritage</a>
+</div>
+</div>
+<button class="macos-button px-5 py-1.5 rounded-md font-label text-xs font-semibold uppercase tracking-wider text-primary">
+            Book a Tour
+        </button>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative h-[90vh] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="Cinematic wide shot of a volcanic vineyard in Lanzarote at sunset" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAnVm6XKIKUKo2MFnq-5ZMPOpW5HnOqv1VAPLCQ11yuqrtEXHPFdQatLZZ6mBw1uBWn1EUi9WUFBxCBAlqawK6ye3tKI42Uvrjjo2pBnun1D0ShZT6NY3ucTjwopNVQ7Ic0d7u23eO98zY6ppyuIZqnQaT5fAlxESp4UMYtr93VBDD9VJuHbqnM6veeDrdun6ZC6cgDvNSv0u7_iE6LqRML7KsvR19MqWYslDBoWV93Aq5VFFvL9uUwdAVxJSpknxLvN9C4BimC5c"/>
+<div class="absolute inset-0 bg-black/30"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-8 w-full">
+<div class="max-w-3xl">
+<span class="inline-block px-3 py-1 bg-white/10 backdrop-blur-md border border-white/20 text-white font-label text-[10px] uppercase tracking-[0.3em] mb-8 rounded">Est. 1894 • Canary Islands</span>
+<h1 class="text-6xl md:text-8xl font-noto-serif text-white leading-[1.1] mb-8">
+                    Volcanic <span class="italic font-light">Soul</span>,<br/>Atlantic Heritage
+                </h1>
+<p class="text-white/90 text-lg md:text-xl font-body max-w-xl mb-12 leading-relaxed font-light">
+                    Handcrafted wines born from the scorched earth of Lanzarote. A testament to resilience, flavor, and the untamed spirit of the ocean.
+                </p>
+<div class="flex gap-4">
+<button class="macos-button-primary px-10 py-4 rounded-lg font-label uppercase tracking-widest text-xs font-bold">
+                        Explore Our Wines
+                    </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Heritage Section -->
+<section class="py-32 bg-surface">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-24 items-center">
+<div class="relative">
+<div class="macos-window rounded-xl">
+<div class="macos-window-header">
+<div class="window-dot dot-red"></div>
+<div class="window-dot dot-yellow"></div>
+<div class="window-dot dot-green"></div>
+</div>
+<img class="w-full object-cover aspect-[4/5]" data-alt="Extreme close-up of dark volcanic soil with a single vine leaf" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqOns6kxe-VUpiGk0JVfPMj4OjSvLuXocKKtyPnGaUuFxKsz3MJN4YTnVBh6vyHucmBWTOjo0K1Ddi7B9mYa0cQCdAL7J4JhuLUkznFHA2r_tm2pQX-n50O-NiCqExpQn0Nn624DkoCRM6jqESuIeoAN3FqLas4UzaHtAE4Xi6HGMUkoVZ7yNdQnXqj4iUJsoets8va2OEvSjcR60LRxgWCh1N-qq9YTZ3BGDWTRZIl98_fSi2ViwJU8YPzB9WymRL16wC8WhXKYc"/>
+</div>
+</div>
+<div class="flex flex-col">
+<h2 class="text-5xl font-noto-serif text-primary mb-10 leading-tight">Born from Fire<br/>and Sea</h2>
+<div class="space-y-8 text-on-surface-variant leading-relaxed font-body font-light text-lg">
+<p>
+                            In the heart of the Atlantic, our vines thrive where others would wither. Each grape is cradled in a "gueria"—a hand-dug pit of volcanic ash—protected by semi-circular stone walls against the relentless trade winds.
+                        </p>
+<p>
+                            This unique viticulture creates a saline, mineral profile unlike any other in the world. Our family has tended these basalt slopes for four generations, preserving a heritage that is literally carved into the earth.
+                        </p>
+</div>
+<div class="mt-12 pt-12 border-t border-outline-variant flex gap-12">
+<div class="flex flex-col">
+<span class="text-4xl font-noto-serif text-primary">300</span>
+<span class="text-[10px] uppercase tracking-[0.2em] text-outline font-bold mt-1">Days of Sun</span>
+</div>
+<div class="flex flex-col">
+<span class="text-4xl font-noto-serif text-primary">100%</span>
+<span class="text-[10px] uppercase tracking-[0.2em] text-outline font-bold mt-1">Hand Harvested</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Collection: Signature Vintages -->
+<section class="py-32 bg-surface-container-low border-y border-outline-variant/30">
+<div class="max-w-7xl mx-auto px-8 mb-20">
+<span class="text-primary font-label text-[10px] font-bold uppercase tracking-[0.3em] mb-4 block">The Sommelier's Selection</span>
+<h2 class="text-5xl font-noto-serif text-primary">Signature Vintages</h2>
+</div>
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-1 md:grid-cols-3 gap-10">
+<!-- Wine 1 -->
+<div class="macos-window group flex flex-col h-full rounded-xl">
+<div class="macos-window-header">
+<div class="window-dot dot-red"></div>
+<div class="window-dot dot-yellow"></div>
+<div class="window-dot dot-green"></div>
+<span class="ml-auto text-[9px] font-bold uppercase tracking-widest text-outline">White Malvasía</span>
+</div>
+<div class="p-8 flex flex-col h-full">
+<div class="relative mb-8 overflow-hidden rounded bg-surface-container h-80 flex items-center justify-center">
+<img class="h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="White wine bottle minimalist label" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDOUv6PaVE_hJ0OkmnrZ6FJ82o3_4B_nynSuDi7lmEhs7D9ZkIKoACaoxcfT6scGr9-quTdmkPfxj0UQykvAHwPQW4HVeEsKATec3Xg9pAzvxVikmS3tnLfpSqURGn17sZ-ssbDCB6kDPRAi1Eo028TOcczRMnJWuFR5iz2zdm-jp8Zgu7svIFQ-WpxOzJA54Y17kbHyqHSnoXWvcKA3w74572ZwgIOJaIFaUmcsDJPMOvPgmKYrB8n3jHGdVj06ok7gkVp0IeBAI"/>
+</div>
+<h3 class="text-2xl font-noto-serif text-primary mb-3">Atlantic Mist 2022</h3>
+<p class="text-on-surface-variant text-sm mb-8 leading-relaxed font-light">
+                        Crisp salinity with notes of green apple, sea spray, and a distinct smoky volcanic finish.
+                    </p>
+<div class="mt-auto pt-6 border-t border-outline-variant/30 flex items-center justify-between">
+<span class="text-xl font-noto-serif text-primary">€42.00</span>
+<button class="macos-button px-4 py-2 rounded-md font-label text-[10px] font-bold uppercase tracking-widest text-primary">
+                            Add to Cart
+                        </button>
+</div>
+</div>
+</div>
+<!-- Wine 2 -->
+<div class="macos-window group flex flex-col h-full rounded-xl">
+<div class="macos-window-header">
+<div class="window-dot dot-red"></div>
+<div class="window-dot dot-yellow"></div>
+<div class="window-dot dot-green"></div>
+<span class="ml-auto text-[9px] font-bold uppercase tracking-widest text-outline">Listán Negro</span>
+</div>
+<div class="p-8 flex flex-col h-full">
+<div class="relative mb-8 overflow-hidden rounded bg-surface-container h-80 flex items-center justify-center">
+<img class="h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Red wine bottle on volcanic rock" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQEwRb19kkt7tmAb5QfpMkCPcDKHaP3X5FcN-xg0dtwkrI-BmDtngQqT0qodUgddxE_lzq6sU2nn9bnAZX8j2EQj-4LUhnEFCe8sGiHrTsGOCZdNvSz_BQ9Fo1a0b09FZsfO1cShhHZZsS8rO73ymN2gQly8gNUFKXs3Kf9ScRjfhEQznJGk3ynRw5QPua2eSWX2L6I8efL5IKdQzyYVpgn1BT5iBrpgpkEuHL4WQygnuFUoxGiJwEciM5j7b0lM0ynzCpje-58Jk"/>
+</div>
+<h3 class="text-2xl font-noto-serif text-primary mb-3">Basalt Reserve</h3>
+<p class="text-on-surface-variant text-sm mb-8 leading-relaxed font-light">
+                        A bold, earthy red with layers of dark cherry, cracked pepper, and sun-baked stone.
+                    </p>
+<div class="mt-auto pt-6 border-t border-outline-variant/30 flex items-center justify-between">
+<span class="text-xl font-noto-serif text-primary">€58.00</span>
+<button class="macos-button px-4 py-2 rounded-md font-label text-[10px] font-bold uppercase tracking-widest text-primary">
+                            Add to Cart
+                        </button>
+</div>
+</div>
+</div>
+<!-- Wine 3 -->
+<div class="macos-window group flex flex-col h-full rounded-xl">
+<div class="macos-window-header">
+<div class="window-dot dot-red"></div>
+<div class="window-dot dot-yellow"></div>
+<div class="window-dot dot-green"></div>
+<span class="ml-auto text-[9px] font-bold uppercase tracking-widest text-outline">Rosé</span>
+</div>
+<div class="p-8 flex flex-col h-full">
+<div class="relative mb-8 overflow-hidden rounded bg-surface-container h-80 flex items-center justify-center">
+<img class="h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Rosé wine bottle in sunlit setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUAuPglWIp9fM2RDgSWBJGJx00pO--GqH2-3mujDqYBTV7dm-ctHlbS3ZPh1zRhXZU937Po9Ig1cEZ1FYOJ5QX3-THnDxxJ9ZhAIuZN0da4ELQtG6Gv-gugJEzjC73-34pILbF16o3x29R6HYFHGkS_qi9cIhmJbj_NbmQPc0S4GXnqd9JB268mn0O0gCVd74Ny4CAERwnyY5facH8oofVCAhahAPzyyTAH2W-wU8FmVHFHoT1dpmIz-smK9AhLrYH7Rvqvr36-rE"/>
+</div>
+<h3 class="text-2xl font-noto-serif text-primary mb-3">Sunset Ash 2023</h3>
+<p class="text-on-surface-variant text-sm mb-8 leading-relaxed font-light">
+                        A delicate balance of wild strawberry and mineral zest, perfect for golden hour by the sea.
+                    </p>
+<div class="mt-auto pt-6 border-t border-outline-variant/30 flex items-center justify-between">
+<span class="text-xl font-noto-serif text-primary">€35.00</span>
+<button class="macos-button px-4 py-2 rounded-md font-label text-[10px] font-bold uppercase tracking-widest text-primary">
+                            Add to Cart
+                        </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Experience Banner -->
+<section class="py-24 bg-surface">
+<div class="max-w-7xl mx-auto px-8">
+<div class="relative rounded-2xl overflow-hidden h-[540px] flex items-center border border-outline-variant/50 shadow-2xl">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="Aerial view of circular vine pits" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQIGYnY9Sur_Q-8JeL6FUIljwnSMpdPaquqhrLIqoYu9zbUc4h5JQCOTAqcA04Hxwu3YeH5EUZ6ZmPvU7t1vF9tWUwDIcFOzS17-iTKEYRy3J0UJbdYARcS8__4O_r9Sqie_I4a1Nqqw327YJP7myQDbn3AtuOrYcEHH929MFtX_JxF9IHvGooyWFsF9MXhA7-vDObJFHmMpup_PGFCbSsmby9qgAVbvRMmBajVQcLO4WHdT5R7oC7QuLIAPepJwGJxX_JwQN5FT8"/>
+<div class="absolute inset-0 bg-primary/40 backdrop-blur-[1px]"></div>
+<div class="relative z-10 px-16 py-20 max-w-2xl text-white">
+<h2 class="text-5xl font-noto-serif mb-8 leading-tight">Experience the Origin</h2>
+<p class="text-xl text-white/90 mb-12 font-body font-light leading-relaxed">
+                        Join us for an intimate journey through our vineyards and cellars. Taste the elements as we share the secrets of volcanic winemaking.
+                    </p>
+<button class="macos-button bg-white text-primary px-10 py-4 rounded-lg font-label uppercase tracking-widest text-xs font-bold border-none shadow-xl">
+                        Book Your Visit
+                    </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-32 bg-surface border-t border-outline-variant/20">
+<div class="max-w-5xl mx-auto px-8">
+<div class="text-center mb-20">
+<span class="material-symbols-outlined text-primary/30 text-5xl mb-4">format_quote</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-20">
+<div class="space-y-6">
+<p class="text-2xl font-noto-serif text-primary italic leading-relaxed font-light">
+                        "Earthbound Sommelier produces some of the most terroir-expressive wines I've encountered in a decade. The salinity is haunting."
+                    </p>
+<div class="pt-4 flex items-center gap-4">
+<div class="w-12 h-px bg-outline-variant"></div>
+<div>
+<span class="block font-bold text-primary font-label text-[10px] uppercase tracking-widest">Elena Vance</span>
+<span class="text-on-surface-variant text-[10px] uppercase tracking-wider">Master Sommelier</span>
+</div>
+</div>
+</div>
+<div class="space-y-6">
+<p class="text-2xl font-noto-serif text-primary italic leading-relaxed font-light">
+                        "To visit this farm is to see the impossible made real. A glass of their Listán Negro is like drinking the soul of the volcano."
+                    </p>
+<div class="pt-4 flex items-center gap-4">
+<div class="w-12 h-px bg-outline-variant"></div>
+<div>
+<span class="block font-bold text-primary font-label text-[10px] uppercase tracking-widest">Julian Thorne</span>
+<span class="text-on-surface-variant text-[10px] uppercase tracking-wider">Travel &amp; Wine Critic</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low w-full py-20 border-t border-outline-variant/30">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-16 px-8 max-w-7xl mx-auto">
+<div>
+<div class="text-xl font-bold text-primary font-noto-serif mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined">landscape</span>
+                Earthbound Sommelier
+            </div>
+<p class="text-on-surface-variant font-label text-[10px] uppercase tracking-[0.2em] leading-loose max-w-xs">
+                © 2024 Earthbound Sommelier.<br/>Volcanic Heritage. Atlantic Soul.<br/>Lanzarote, Canary Islands.
+            </p>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<div class="flex flex-col gap-4 font-label text-[10px] uppercase tracking-widest font-bold">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Shipping Info</a>
+</div>
+<div class="flex flex-col gap-4 font-label text-[10px] uppercase tracking-widest font-bold">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Trade &amp; Press</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Contact</a>
+</div>
+</div>
+<div class="flex flex-col gap-6">
+<span class="text-primary font-label text-[10px] font-bold uppercase tracking-[0.3em]">Follow Our Journey</span>
+<div class="flex gap-6">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-xl">public</span>
+</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-xl">camera</span>
+</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-xl">mail</span>
+</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

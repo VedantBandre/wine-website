@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Basalt Reserve 2021 | Heritage Digital</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+                  "inverse-surface": "#2f3131",
+                  "on-primary-fixed": "#410000",
+                  "surface-variant": "#e2e2e2",
+                  "outline-variant": "#c3c7cb",
+                  "on-error-container": "#93000a",
+                  "on-surface": "#1a1c1c",
+                  "on-secondary": "#ffffff",
+                  "on-primary-fixed-variant": "#920703",
+                  "on-secondary-fixed-variant": "#304a55",
+                  "error-container": "#ffdad6",
+                  "secondary": "#48626e",
+                  "primary-fixed": "#ffdad4",
+                  "on-surface-variant": "#43474b",
+                  "on-tertiary-fixed": "#051e28",
+                  "on-tertiary-container": "#9bb3c0",
+                  "on-primary": "#ffffff",
+                  "surface-container-high": "#e8e8e8",
+                  "on-tertiary": "#ffffff",
+                  "tertiary-fixed-dim": "#b1cad7",
+                  "tertiary-container": "#2f4651",
+                  "on-background": "#1a1c1c",
+                  "tertiary-fixed": "#cde6f4",
+                  "tertiary": "#18303a",
+                  "error": "#ba1a1a",
+                  "surface-container": "#eeeeee",
+                  "primary": "#620000",
+                  "surface-dim": "#dadada",
+                  "primary-container": "#8c0100",
+                  "on-primary-container": "#ff9281",
+                  "on-secondary-container": "#4e6874",
+                  "on-error": "#ffffff",
+                  "surface-container-lowest": "#ffffff",
+                  "background": "#f9f9f9",
+                  "inverse-on-surface": "#f1f1f1",
+                  "secondary-fixed": "#cbe7f5",
+                  "surface": "#f9f9f9",
+                  "secondary-fixed-dim": "#afcbd8",
+                  "on-secondary-fixed": "#021f29",
+                  "inverse-primary": "#ffb4a8",
+                  "primary-fixed-dim": "#ffb4a8",
+                  "surface-tint": "#b52619",
+                  "surface-container-low": "#f4f3f3",
+                  "on-tertiary-fixed-variant": "#334a55",
+                  "surface-container-highest": "#e2e2e2",
+                  "surface-bright": "#f9f9f9",
+                  "secondary-container": "#cbe7f5",
+                  "outline": "#73777b"
+          },
+          "borderRadius": {
+                  "DEFAULT": "0.25rem",
+                  "lg": "0.5rem",
+                  "xl": "0.75rem",
+                  "full": "9999px"
+          },
+          "fontFamily": {
+                  "headline": ["Noto Serif"],
+                  "body": ["Manrope"],
+                  "label": ["Manrope"]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    body { font-family: 'Manrope', sans-serif; background-color: #f9f9f9; }
+    h1, h2, h3, .serif { font-family: 'Noto Serif', serif; }
+    .texture-overlay {
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+      opacity: 0.02;
+      pointer-events: none;
+    }
+    .macos-btn {
+      background: linear-gradient(180deg, #620000 0%, #8c0100 100%);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+<body class="text-on-surface overflow-x-hidden">
+<div class="fixed inset-0 texture-overlay z-50"></div>
+<!-- Shared Component: TopNavBar -->
+<nav class="bg-[#f9f9f9] dark:bg-stone-950 docked full-width top-0 z-50 shadow-sm dark:shadow-none sticky">
+<div class="flex justify-between items-center px-12 py-6 w-full max-w-[1920px] mx-auto">
+<div class="text-2xl font-bold font-serif text-[#36454F] dark:text-stone-100 italic tracking-tight">Heritage Digital</div>
+<div class="hidden md:flex gap-10">
+<a class="text-[#620000] dark:text-red-400 border-b border-[#620000] font-serif font-bold italic tracking-tight hover:text-[#620000] dark:hover:text-red-300 transition-colors duration-300" href="#">Collections</a>
+<a class="text-[#36454F] dark:text-stone-400 font-serif font-bold italic tracking-tight hover:text-[#620000] dark:hover:text-red-300 transition-colors duration-300" href="#">Vineyards</a>
+<a class="text-[#36454F] dark:text-stone-400 font-serif font-bold italic tracking-tight hover:text-[#620000] dark:hover:text-red-300 transition-colors duration-300" href="#">Our Story</a>
+<a class="text-[#36454F] dark:text-stone-400 font-serif font-bold italic tracking-tight hover:text-[#620000] dark:hover:text-red-300 transition-colors duration-300" href="#">Journal</a>
+</div>
+<div class="flex items-center gap-6 text-[#36454F] dark:text-stone-300">
+<button class="material-symbols-outlined hover:text-[#620000] transition-colors">shopping_bag</button>
+<button class="material-symbols-outlined hover:text-[#620000] transition-colors">person</button>
+</div>
+</div>
+</nav>
+<main class="max-w-[1440px] mx-auto px-6 md:px-12 pt-8">
+<!-- Breadcrumbs -->
+<nav class="mb-12 flex gap-3 text-label-md text-on-surface-variant uppercase tracking-widest font-medium text-xs">
+<a class="hover:text-primary transition-colors" href="#">Home</a>
+<span class="text-outline-variant">/</span>
+<a class="hover:text-primary transition-colors" href="#">Wines</a>
+<span class="text-outline-variant">/</span>
+<a class="hover:text-primary transition-colors" href="#">Red</a>
+<span class="text-outline-variant">/</span>
+<span class="text-on-surface">Basalt Reserve</span>
+</nav>
+<!-- Product Hero Section -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start mb-24">
+<!-- Image Gallery -->
+<div class="lg:col-span-7 flex flex-col gap-6">
+<div class="relative bg-surface-container overflow-hidden rounded-xl aspect-[4/5] flex items-center justify-center group shadow-2xl shadow-on-surface/5">
+<img alt="Basalt Reserve 2021 Bottle" class="h-full w-full object-cover mix-blend-multiply" data-alt="Close-up of a dark wine bottle with a minimal textured label standing on a jagged dark volcanic basalt rock under dramatic cinematic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZVYrC6EvFuw6rbwfMwcnNc3Sx6iGpjlbvZPOCEm4YgFtICDtJVWnrfUgqMDzmct611yP4E_pe11IneY6onWwOCt7CFNK74KoTJTIRf3Q1sfq6GoRfwdZ-rPboqrpfNXp2loPMAgzV6R2Pt011YrhQe2WGe-v7rz06h63f7v8sdnro_iMAWF-V75VXTIYapLa-78Yt3embqbGJczCMsjFtWJqQ5_J3vQfHYM8TI_zUm8ZNBE7vKh-lYfCusYv6fkEYIqqGwq_8noI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/20 to-transparent"></div>
+</div>
+<div class="grid grid-cols-4 gap-4">
+<div class="bg-surface-container rounded-lg aspect-square overflow-hidden cursor-pointer border-2 border-primary">
+<img class="w-full h-full object-cover" data-alt="Macro detail of red wine pouring into a crystal glass against a dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfDsi6tJCdNFeNZ4nlQV2niysO6VXrCDZkBMaPy7ZtlVbI0pdapyGGotw1O6z0ECZjp3MBD8BuqXwKIvQErX4ZvYM4gMtGrAa52wtMQehhV0enIrQW6JMiqbkT7Bp_AOvrzdLenhG0zRtqyZ4_Jbjo9ozIpiNioAK6xj0hIJWv5xHdCbBMt364LaXFUYNqcyumBNg3eTWGIIM6QiqsQUS8k2j4OexOlRp1VaLyRU84hpo3UUP6wL7ndeJLfFxRJPU72NasMgMKvtc"/>
+</div>
+<div class="bg-surface-container rounded-lg aspect-square overflow-hidden cursor-pointer hover:opacity-80 transition-opacity">
+<img class="w-full h-full object-cover" data-alt="The volcanic vineyard landscape of Lanzarote with low stone walls protecting vines" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-8g8kNjli5OqkoI4pdKkd-hoo6b-dIQaopAzKax8YkFUAEG_7R81U3ZXULbMrr7ywizKkPMb-N_SDkUsZUmtISysWrDbN64xW95Tn1MMQPDsbcwsbFnNxORvd5wXWB7rmW4DbGx0k8XUYGii7xMlYQpFivFg4bZufaveDDQLVTEpcYDqYO4oS4lF2Y6PWh4eKpBLUY9CT5Ww6vCYT7rI5wI9atOiyDiFx57T2sYbktahPzL7mSEtDL9KGljR5_xGSOgR0m2lBRro"/>
+</div>
+<div class="bg-surface-container rounded-lg aspect-square overflow-hidden cursor-pointer hover:opacity-80 transition-opacity">
+<img class="w-full h-full object-cover" data-alt="Wine cellar with old oak barrels stored in a dark stone room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7ZAYAIIsre5eYwn1eehEnl5szyJFs8x2v0AnLuoHhYhrqHUfUOER18QT5NPBaf5QwO89htjdmCOE9zNh8rDWb5T3SFPH9BtYb-RzIkyiOxc6jcdFEijwOYgHExJrzax5AuvfPEQ9pteIdq5XTVrR1uFw4cIzWCDgOw0BOvz6x0-I241z1ebh4q4_i0V_x0S1xAdA6tKa1n-gEOSsCGl7TF2J-UhgJauj9p-z0vPaSVGivlwJOlhjnNj3NlRTgQrHkao-2QvVTbvc"/>
+</div>
+<div class="bg-surface-container rounded-lg aspect-square overflow-hidden cursor-pointer hover:opacity-80 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-outline">play_circle</span>
+</div>
+</div>
+</div>
+<!-- Purchase Sidebar -->
+<div class="lg:col-span-5 sticky top-32">
+<div class="flex flex-col gap-8">
+<div>
+<h1 class="text-5xl lg:text-7xl font-bold tracking-tight mb-4 text-[#36454F]">Basalt Reserve 2021</h1>
+<p class="text-headline-md italic text-primary mb-6">Listán Negro • Lanzarote, ES</p>
+<div class="flex items-center gap-2 mb-8">
+<div class="flex text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">star_half</span>
+</div>
+<span class="text-label-md text-on-surface-variant">(48 Reviews)</span>
+</div>
+<div class="text-4xl font-headline font-bold text-on-surface">$58.00</div>
+</div>
+<!-- Purchase Card -->
+<div class="bg-surface-container-low p-8 rounded-xl flex flex-col gap-6 shadow-sm border border-outline-variant/10">
+<div class="flex items-center gap-3 text-green-700 font-semibold">
+<span class="material-symbols-outlined text-sm">check_circle</span>
+<span>Available to Ship</span>
+</div>
+<div class="space-y-4">
+<button class="macos-btn w-full py-4 px-8 rounded-lg text-white font-bold flex items-center justify-center gap-3 group active:opacity-80 active:scale-[0.98] transition-all">
+<span class="material-symbols-outlined text-lg">shopping_cart</span>
+                Add to Cart
+              </button>
+<div class="relative py-4 px-6 border border-outline-variant/30 rounded-lg flex items-center justify-between cursor-pointer hover:bg-surface-container-high transition-colors">
+<div class="flex flex-col">
+<span class="text-sm font-bold">Subscribe &amp; Save</span>
+<span class="text-xs text-on-surface-variant">Deliver every 2 months</span>
+</div>
+<div class="text-primary font-bold">Save 15%</div>
+</div>
+</div>
+<div class="pt-4 border-t border-outline-variant/20 flex items-center justify-between text-xs text-on-surface-variant uppercase tracking-widest font-bold">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">local_shipping</span>
+                Free Shipping on 6+ Bottles
+              </div>
+</div>
+</div>
+<!-- Specs Summary -->
+<div class="grid grid-cols-2 gap-y-6 pt-4 border-t border-outline-variant/20">
+<div>
+<div class="text-label-md text-on-surface-variant uppercase tracking-widest mb-1">Vintage</div>
+<div class="font-bold">2021</div>
+</div>
+<div>
+<div class="text-label-md text-on-surface-variant uppercase tracking-widest mb-1">Region</div>
+<div class="font-bold">Lanzarote</div>
+</div>
+<div>
+<div class="text-label-md text-on-surface-variant uppercase tracking-widest mb-1">Body</div>
+<div class="font-bold italic">Full &amp; Earthy</div>
+</div>
+<div>
+<div class="text-label-md text-on-surface-variant uppercase tracking-widest mb-1">Alcohol</div>
+<div class="font-bold">14.5%</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Product Narrative Section -->
+<section class="mb-32 py-24 bg-tertiary text-on-tertiary -mx-6 md:-mx-12 px-12 grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div class="relative h-[600px] rounded-xl overflow-hidden shadow-2xl">
+<img alt="Volcanic Soil" class="w-full h-full object-cover" data-alt="Extreme close-up of dark crumbly volcanic ash and jagged black basalt stones with a single green vine sprout" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQUymysxMRgknQGFegu0shjLs_e8SyQqSW8HVFceuXVh0KOdy1kQNeSZd1beSoF0FbGnLGLKGnZrkhdm0P20iLBa5NBGcNxFvviACsqPpb7uF4oLOg5DRNJY05zbT6r283ppPhUZLOdkkz56xrP1mA2l-CAZNi3c5rZuoWdLfjighS7_xBniGsAY3Ge5-jenxR9_nqkAVyz5xk-CbMQE5WVRV7txZEpX7hHPFTTstKu7GF9NH77MyyHls8GDy6TEDjc3wOH402T24"/>
+<div class="absolute inset-0 bg-primary/10"></div>
+</div>
+<div class="max-w-xl">
+<h2 class="text-5xl font-bold mb-8 italic">Born from Fire</h2>
+<p class="text-lg leading-relaxed mb-8 font-body opacity-90">
+          The 2021 Basalt Reserve is a testament to the resilience of the Listán Negro grape. Cultivated in the dark, moon-like craters of Lanzarote's volcanic landscape, each vine is shielded by hand-built stone semicircles (hoyos) to withstand the relentless Atlantic winds.
+        </p>
+<div class="space-y-12">
+<div>
+<h3 class="text-xl font-bold mb-4 uppercase tracking-widest text-on-tertiary-container flex items-center gap-3">
+<span class="h-[1px] w-12 bg-on-tertiary-container"></span>
+              Tasting Profile
+            </h3>
+<div class="flex gap-12">
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-4xl mb-2">flare</span>
+<span class="text-xs uppercase font-bold tracking-tighter">Mineral</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-4xl mb-2">nutrition</span>
+<span class="text-xs uppercase font-bold tracking-tighter">Dark Cherry</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-4xl mb-2">grain</span>
+<span class="text-xs uppercase font-bold tracking-tighter">Pepper</span>
+</div>
+</div>
+</div>
+<p class="text-md font-body leading-relaxed opacity-80">
+            On the nose, it reveals intense aromas of wild blackberries, graphite, and cracked black pepper. The palate is structural and deep, with a salty mineral finish that speaks directly of its volcanic heritage.
+          </p>
+</div>
+</div>
+</section>
+<!-- Specifications Table -->
+<section class="mb-32">
+<h2 class="text-3xl font-bold mb-12 flex items-center gap-4">
+        Technical Specifications
+        <span class="h-px flex-1 bg-outline-variant/30"></span>
+</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-24 gap-y-2">
+<div class="flex justify-between py-5 border-b border-outline-variant/10">
+<span class="text-on-surface-variant font-medium">Grape Variety</span>
+<span class="font-bold">100% Listán Negro</span>
+</div>
+<div class="flex justify-between py-5 border-b border-outline-variant/10">
+<span class="text-on-surface-variant font-medium">Vine Age</span>
+<span class="font-bold">80 - 120 Years</span>
+</div>
+<div class="flex justify-between py-5 border-b border-outline-variant/10">
+<span class="text-on-surface-variant font-medium">Aging</span>
+<span class="font-bold">18 Months French Oak</span>
+</div>
+<div class="flex justify-between py-5 border-b border-outline-variant/10">
+<span class="text-on-surface-variant font-medium">Elevation</span>
+<span class="font-bold">400m Above Sea Level</span>
+</div>
+<div class="flex justify-between py-5 border-b border-outline-variant/10">
+<span class="text-on-surface-variant font-medium">Ph / Acidity</span>
+<span class="font-bold">3.4 pH / 5.8 g/L</span>
+</div>
+<div class="flex justify-between py-5 border-b border-outline-variant/10">
+<span class="text-on-surface-variant font-medium">Soil Type</span>
+<span class="font-bold">Volcanic Ash &amp; Basalt Rock</span>
+</div>
+</div>
+</section>
+<!-- Reviews Section -->
+<section class="mb-32">
+<div class="flex justify-between items-end mb-16">
+<div>
+<h2 class="text-4xl font-bold italic mb-2">Voices from the Cellar</h2>
+<p class="text-on-surface-variant uppercase tracking-widest text-xs font-bold">The Sommelier's Perspective</p>
+</div>
+<button class="border border-outline py-3 px-8 rounded-lg hover:bg-surface-container transition-colors font-bold text-sm">Write a Review</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Review Card 1 -->
+<div class="bg-surface-container-lowest p-10 rounded-xl shadow-lg shadow-on-surface/5 border border-outline-variant/10 flex flex-col gap-6">
+<div class="flex text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="italic text-lg font-headline">"Unlike any red I've tasted. It has a physical weight that feels like the island itself."</p>
+<div class="mt-auto flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest"></div>
+<div>
+<div class="font-bold text-sm">Julian V.</div>
+<div class="text-xs text-on-surface-variant uppercase tracking-tighter">Verified Sommelier</div>
+</div>
+</div>
+</div>
+<!-- Review Card 2 -->
+<div class="bg-surface-container-lowest p-10 rounded-xl shadow-lg shadow-on-surface/5 border border-outline-variant/10 flex flex-col gap-6">
+<div class="flex text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">star</span>
+</div>
+<p class="italic text-lg font-headline">"Perfect pairing for grilled lamb. The smoky notes are exceptional."</p>
+<div class="mt-auto flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest"></div>
+<div>
+<div class="font-bold text-sm">Elena S.</div>
+<div class="text-xs text-on-surface-variant uppercase tracking-tighter">Loyalty Member</div>
+</div>
+</div>
+</div>
+<!-- Review Card 3 -->
+<div class="bg-surface-container-lowest p-10 rounded-xl shadow-lg shadow-on-surface/5 border border-outline-variant/10 flex flex-col gap-6">
+<div class="flex text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="italic text-lg font-headline">"The aging in French oak has rounded the tannins beautifully. Still very vibrant."</p>
+<div class="mt-auto flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest"></div>
+<div>
+<div class="font-bold text-sm">Marcus Thorne</div>
+<div class="text-xs text-on-surface-variant uppercase tracking-tighter">Oenophile</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Cross-selling Section -->
+<section class="mb-32">
+<h2 class="text-2xl font-bold mb-12 uppercase tracking-[0.2em] text-center">You Might Also Enjoy</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+<div class="group cursor-pointer">
+<div class="bg-surface-container rounded-lg aspect-[3/4] mb-6 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Tall slender wine bottle with a white label and gold foil seal" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCN4lhLl9L-5EJoeBCVscvo8AVqe5pelaMCv2DceSDIgHjvD8jXJVD-4kbLM_9PMYsKYUI5_8riHFKb_h0qBlSUqiUikjCyw6a0BQDRtptjEG5yus4h4Dj6m-yNoQJa1ZV10CUC5BnVoatrREuJHykS840pPWLnNlVZfR_Kal_QTDzJOVfimW7yZIrl4-OBcZsN0v-hhYNwJ_uHPQgiTPuaHCYwBbUl74ZEPJoS5mjTlHbLAAyGO1KLpueiSbkTvcDV0aJK-zW9mYk"/>
+</div>
+<h3 class="font-bold text-lg mb-1">Oceanic White 2022</h3>
+<div class="text-on-surface-variant text-sm mb-2">Diego Volcanico</div>
+<div class="font-headline font-bold">$42.00</div>
+</div>
+<div class="group cursor-pointer">
+<div class="bg-surface-container rounded-lg aspect-[3/4] mb-6 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Classic burgundy shaped wine bottle with a rustic textured label" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmmKProoFRHjqaYFA2VlC9Yg-e9K2hQMYnsI0RfYjVX0wZ3E9vzEVsZ6wNy7Mqt6eYOA4QQo0QGwsYOvy3pQXKIQT1wGpVsKs0mwEKBwYpl6pKvKurahuJ3LYfjqbN8wR66UQvtDhqqPkfIV5B8bDuXtUdGiYmjMou4jgZlTgRnxsGhsrzclEYKyfVTo6ZBwobtaqhmWWRdhGYuAko34I0HSHNNtvoaeAAUojZRKj7-CQ9616yief7X0IrixUbCjCszAIz9bUGeA8"/>
+</div>
+<h3 class="font-bold text-lg mb-1">Magma Rouge 2019</h3>
+<div class="text-on-surface-variant text-sm mb-2">Syrah Blend</div>
+<div class="font-headline font-bold">$75.00</div>
+</div>
+<div class="group cursor-pointer">
+<div class="bg-surface-container rounded-lg aspect-[3/4] mb-6 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Sleek modern wine bottle with an minimalist black label" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvOxMg1Arhep9BZo_7QHfD8Xlwj3tdJMofhkTww7bhIQlY2MeGTuQY8Y5AgEefJ8Ynx-TMXk0ME5RHRgFAUnAwAlVVpfWmLScOUBqBhXzmXei5kfIBAznguSQlYfDPES__Ak5zRzg5udBvRQZgbAdacoppSUBTt30WkDLOf-GRzEcOnvZsC4A4WJaKPmeXVaIqW2rH_7yOVK-NSQQsCTWi1dPOh0EcUilgiaDCwHPmmMZ3tkbZH11pQO0mwBxCxNHcE1Pt_RUwfqg"/>
+</div>
+<h3 class="font-bold text-lg mb-1">Old Vine Malvasía</h3>
+<div class="text-on-surface-variant text-sm mb-2">Sweet Reserve</div>
+<div class="font-headline font-bold">$92.00</div>
+</div>
+<div class="group cursor-pointer">
+<div class="bg-surface-container rounded-lg aspect-[3/4] mb-6 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Artisanal wine bottle wrapped in brown paper and tied with a twine string" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcs0GTQBdqrVFBIoWz2wl3mnXX2Rpo18_sqx9jNKzLtaCokwJz_1UqGRhcGzR2kr5WctKXizdALjBFZU6EzMqujfe0kO4xDiEH5ePj9k7cUkCo3mur_rha9md6BN_z0xGQvj6_JMHaSPY1ubXutWHpTgUdO6Z2rixFac1-OswQpUQvFaAaIx6DzVFwy7KHF4yMWz9-gCVJOoizHcKwSNn4ysQzQqZgUhB2JovBSqJDUY-mov-Lq6vbo0Gn0KCmppKoVG_GgCxTIsk"/>
+</div>
+<h3 class="font-bold text-lg mb-1">Basalt Rosé 2023</h3>
+<div class="text-on-surface-variant text-sm mb-2">Limited Harvest</div>
+<div class="font-headline font-bold">$38.00</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Shared Component: Footer -->
+<footer class="bg-[#eeeeee] dark:bg-stone-900 w-full mt-24">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 px-12 py-16 w-full">
+<div class="flex flex-col gap-6">
+<div class="text-lg font-serif font-bold text-[#36454F] dark:text-stone-200">Heritage Digital</div>
+<p class="text-xs font-sans uppercase tracking-widest text-[#36454F] dark:text-stone-400 leading-relaxed">
+          Crafted for the Architectural Editorial. Celebrating the dialogue between earth, architecture, and the vine.
+        </p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="text-xs font-bold uppercase tracking-widest text-[#36454F]">Explore</h4>
+<a class="text-xs uppercase tracking-widest text-[#36454F] dark:text-stone-500 hover:text-[#620000] underline underline-offset-4 transition-all duration-300" href="#">Sustainability</a>
+<a class="text-xs uppercase tracking-widest text-[#36454F] dark:text-stone-500 hover:text-[#620000] underline underline-offset-4 transition-all duration-300" href="#">Shipping &amp; Returns</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="text-xs font-bold uppercase tracking-widest text-[#36454F]">Connect</h4>
+<a class="text-xs uppercase tracking-widest text-[#36454F] dark:text-stone-500 hover:text-[#620000] underline underline-offset-4 transition-all duration-300" href="#">Contact</a>
+<a class="text-xs uppercase tracking-widest text-[#36454F] dark:text-stone-500 hover:text-[#620000] underline underline-offset-4 transition-all duration-300" href="#">Privacy Policy</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="text-xs font-bold uppercase tracking-widest text-[#36454F]">Journal</h4>
+<p class="text-xs text-on-surface-variant italic">Join our cellar list for exclusive vintage releases and editorial content.</p>
+<div class="flex">
+<input class="bg-surface px-4 py-2 text-xs w-full border-none focus:ring-1 focus:ring-primary" placeholder="Email Address" type="email"/>
+<button class="bg-primary text-white px-4 material-symbols-outlined text-sm">arrow_forward</button>
+</div>
+</div>
+</div>
+<div class="px-12 py-8 border-t border-[#dadada] dark:border-stone-800 text-[10px] text-center font-sans uppercase tracking-[0.3em] text-on-surface-variant">
+      © 2024 Heritage Digital. All rights reserved. Crafted for the Architectural Editorial.
+    </div>
+</footer>
+</body></html>
